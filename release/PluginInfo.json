@@ -1,0 +1,10 @@
+{
+  "FullName":"All Engrams",
+  "Description":"(1.8) easy way to learn all engrams",
+  "Version":1.8,
+  "MinApiVersion":3.51,
+  "ResourceId":6,
+  "Dependencies":[
+    "Permissions"
+  ]
+}
